@@ -1,0 +1,23 @@
+{
+ "format": "emmett",
+ "version": 1,
+ "name": "Deep Work",
+ "by": "Emmett",
+ "modes": [
+  {
+   "name": "Deep Work",
+   "blurb": "No pop-ups, a clean desktop and a screen that stays on",
+   "color": "#2f6d9e",
+   "changes": {
+    "notifications": "off",
+    "icons": "off",
+    "dock": "off",
+    "awake": "on"
+   }
+  }
+ ],
+ "tools": {
+  "timerFocus": 50,
+  "timerBreak": 10
+ }
+}

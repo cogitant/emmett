@@ -1,0 +1,49 @@
+{
+ "format": "emmett",
+ "version": 1,
+ "name": "Matcha",
+ "by": "Emmett",
+ "look": {
+  "theme": "ownmatcha",
+  "accent": "",
+  "ambient": true,
+  "ambientStyle": "float",
+  "ambientSpeed": 2
+ },
+ "themes": [
+  {
+   "id": "ownmatcha",
+   "name": "Matcha",
+   "blur": 16,
+   "bg": "#f3f5ea",
+   "card": "#ffffff",
+   "text": "#23301f",
+   "accent": "#4c7a34",
+   "nav": "#dfe7cc",
+   "blob1": "#d3e3b4",
+   "blob2": "#f0e4c0",
+   "blob3": "#c0dcc4"
+  }
+ ],
+ "designs": [
+  {
+   "id": "ownmatchabg",
+   "name": "Matcha",
+   "style": "hills",
+   "colors": [
+    "#eef2dc",
+    "#fff4c9",
+    "#b5cf90",
+    "#7fa765",
+    "#4c7a45"
+   ],
+   "seed": 12,
+   "soft": 50,
+   "grain": 0,
+   "speed": 3
+  }
+ ],
+ "avatar": {
+  "skin": "theme"
+ }
+}

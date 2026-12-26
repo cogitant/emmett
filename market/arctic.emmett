@@ -1,0 +1,48 @@
+{
+ "format": "emmett",
+ "version": 1,
+ "name": "Arctic",
+ "by": "Emmett",
+ "look": {
+  "theme": "ownarctic",
+  "accent": "",
+  "ambient": true,
+  "ambientStyle": "drift",
+  "ambientSpeed": 2
+ },
+ "themes": [
+  {
+   "id": "ownarctic",
+   "name": "Arctic",
+   "blur": 16,
+   "bg": "#e9f1f7",
+   "card": "#ffffff",
+   "text": "#16283a",
+   "accent": "#1f6d9c",
+   "nav": "#d6e4ef",
+   "blob1": "#bfdcf0",
+   "blob2": "#d9d3f2",
+   "blob3": "#c9eee9"
+  }
+ ],
+ "designs": [
+  {
+   "id": "ownarcticbg",
+   "name": "Arctic",
+   "style": "glow",
+   "colors": [
+    "#dcebf5",
+    "#8fc6e8",
+    "#b9b4ee",
+    "#a9e5dc"
+   ],
+   "seed": 4,
+   "soft": 75,
+   "grain": 0,
+   "speed": 3
+  }
+ ],
+ "avatar": {
+  "skin": "theme"
+ }
+}

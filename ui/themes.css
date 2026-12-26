@@ -1,0 +1,99 @@
+/* A theme is a set of colours. Theme buttons carry data-theme too, so each one previews itself.
+   To add a theme: copy a block, change its name, and add that name to THEMES in app.js. */
+:root, [data-theme] {
+  color-scheme: light dark;
+  --bg: light-dark(#fbf6ec, #101b1b);
+  --card: light-dark(#fffdf8, #182727);
+  --line: light-dark(#e2d9c8, #2b3f3e);
+  --text: light-dark(#1c2b2a, #edf1ec);
+  --muted: light-dark(#5b6a67, #a3b5b1);
+  --accent: light-dark(#0f4f4c, #8fd0c6);
+  --on-accent: light-dark(#fbf6ec, #0c2423);
+  --nav: #0f4f4c;
+  --nav-text: #d5e5e0;
+  --nav-on: #fbf6ec;
+  --nav-on-text: #0f4f4c;
+  --popup: var(--card);
+  --blob1: transparent; --blob2: transparent; --blob3: transparent;
+  --blur: 0px;
+  --shine: transparent;
+}
+[data-theme="light"] { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
+
+[data-theme="glass"] {
+  color-scheme: light;
+  --bg: #dfe9f5; --card: #ffffff80; --line: #ffffffb3; --text: #14202e; --muted: #334357;
+  --accent: #0a5fc4; --on-accent: #ffffff; --nav: #ffffff59; --nav-text: #1f2f42; --nav-on: #ffffffbf; --nav-on-text: #0a4f9f;
+  --popup: #f3f8fd; --blob1: #7cc4ff; --blob2: #ffb3d1; --blob3: #a9f0d8; --blur: 26px; --shine: #ffffff99;
+}
+[data-theme="glass-dark"] {
+  color-scheme: dark;
+  --bg: #0b1020; --card: #ffffff14; --line: #ffffff2e; --text: #f1f5fc; --muted: #cdd6e5;
+  --accent: #8cc8ff; --on-accent: #06203a; --nav: #ffffff0f; --nav-text: #d5deec; --nav-on: #ffffff2b; --nav-on-text: #ffffff;
+  --popup: #18203a; --blob1: #1f48a3; --blob2: #6d2680; --blob3: #094e54; --blur: 26px; --shine: #ffffff26;
+}
+[data-theme="aurora"] {
+  color-scheme: dark;
+  --bg: #071a1f; --card: #0f2a30d9; --line: #24505a; --text: #e9fbf6; --muted: #9ecbc2;
+  --accent: #6ff0bd; --on-accent: #04261b; --nav: #06252ccc; --nav-text: #bfe6dc; --nav-on: #6ff0bd; --nav-on-text: #04261b;
+  --popup: #0f2a30; --blob1: #0a5341; --blob2: #452d8a; --blob3: #0d5174; --shine: #6ff0bd1f;
+}
+[data-theme="sunset"] {
+  color-scheme: light;
+  --bg: #fff0e4; --card: #fffaf5e0; --line: #f3cfb8; --text: #3a1c22; --muted: #62393f;
+  --accent: #b8323f; --on-accent: #ffffff; --nav: #7d2440; --nav-text: #ffdccb; --nav-on: #ffe3d0; --nav-on-text: #7d2440;
+  --popup: #fffaf5; --blob1: #ffc08a; --blob2: #ff9db0; --blob3: #ffe19a; --shine: #ffffff80;
+}
+[data-theme="ocean"] {
+  color-scheme: dark;
+  --bg: #06182b; --card: #0c2743e0; --line: #1f476f; --text: #eaf4ff; --muted: #adc7e2;
+  --accent: #5cc3ff; --on-accent: #03223a; --nav: #041222cc; --nav-text: #b5d0ea; --nav-on: #5cc3ff; --nav-on-text: #03223a;
+  --popup: #0c2743; --blob1: #0a437a; --blob2: #085a66; --blob3: #263b9c; --shine: #5cc3ff1f;
+}
+[data-theme="forest"] {
+  color-scheme: light;
+  --bg: #eff3e6; --card: #fbfcf6; --line: #d3dcc0; --text: #1f2a18; --muted: #566549;
+  --accent: #3a6b1f; --on-accent: #ffffff; --nav: #26401a; --nav-text: #d3e2c4; --nav-on: #e6f0d6; --nav-on-text: #26401a;
+}
+[data-theme="lavender"] {
+  color-scheme: light;
+  --bg: #f4f0fb; --card: #fefcff; --line: #dfd4f0; --text: #2a2140; --muted: #655a80;
+  --accent: #6741b8; --on-accent: #ffffff; --nav: #46307f; --nav-text: #e0d6f7; --nav-on: #f0e8ff; --nav-on-text: #46307f;
+}
+[data-theme="rose"] {
+  color-scheme: light;
+  --bg: #fcf0f3; --card: #fffbfc; --line: #f0d2da; --text: #3a1a25; --muted: #7c5361;
+  --accent: #ac2a58; --on-accent: #ffffff; --nav: #f3cdd8; --nav-text: #5e2338; --nav-on: #ffffff; --nav-on-text: #8c1f46;
+}
+[data-theme="frost"] {
+  color-scheme: dark;
+  --bg: #2b313d; --card: #363d4b; --line: #4a5365; --text: #eef1f6; --muted: #bcc6d6;
+  --accent: #8fc3d1; --on-accent: #1c2733; --nav: #232833; --nav-text: #c9d2e0; --nav-on: #434c5e; --nav-on-text: #ffffff;
+}
+[data-theme="midnight"] {
+  color-scheme: dark;
+  --bg: #000000; --card: #0c0c0f; --line: #26262c; --text: #f4f4f6; --muted: #a2a2ad;
+  --accent: #a7a4ff; --on-accent: #111033; --nav: #000000; --nav-text: #bcbcc6; --nav-on: #1c1c23; --nav-on-text: #ffffff;
+}
+[data-theme="neon"] {
+  color-scheme: dark;
+  --bg: #0d0718; --card: #180d2be0; --line: #5b2a8c; --text: #f8efff; --muted: #c4a9dd;
+  --accent: #ff5fd2; --on-accent: #33002a; --nav: #0a0513cc; --nav-text: #dcc4f2; --nav-on: #21e6e6; --nav-on-text: #042b2b;
+  --popup: #180d2b; --blob1: #5f1889; --blob2: #084350; --blob3: #7a1052; --shine: #ff5fd233;
+}
+[data-theme="terminal"] {
+  color-scheme: dark;
+  --bg: #0a0f0a; --card: #0f170f; --line: #234023; --text: #c9f7c9; --muted: #86bd86;
+  --accent: #5ff05f; --on-accent: #062006; --nav: #070b07; --nav-text: #9fd89f; --nav-on: #153015; --nav-on-text: #c9f7c9;
+}
+[data-theme="mono"] {
+  color-scheme: light;
+  --bg: #f5f5f5; --card: #ffffff; --line: #d9d9d9; --text: #171717; --muted: #5c5c5c;
+  --accent: #171717; --on-accent: #ffffff; --nav: #171717; --nav-text: #cfcfcf; --nav-on: #ffffff; --nav-on-text: #171717;
+}
+[data-theme="contrast"] {
+  color-scheme: dark;
+  --bg: #000000; --card: #000000; --line: #ffffff; --text: #ffffff; --muted: #ffffff;
+  --accent: #ffe600; --on-accent: #000000; --nav: #000000; --nav-text: #ffffff; --nav-on: #ffe600; --nav-on-text: #000000;
+}

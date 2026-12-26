@@ -1,0 +1,48 @@
+{
+ "format": "emmett",
+ "version": 1,
+ "name": "Synthwave",
+ "by": "Emmett",
+ "look": {
+  "theme": "ownsynthwave",
+  "accent": "",
+  "ambient": true,
+  "ambientStyle": "orbit",
+  "ambientSpeed": 2
+ },
+ "themes": [
+  {
+   "id": "ownsynthwave",
+   "name": "Synthwave",
+   "blur": 20,
+   "bg": "#150a2b",
+   "card": "#24123f",
+   "text": "#f8ecff",
+   "accent": "#ff5fb0",
+   "nav": "#1d0f38",
+   "blob1": "#8a1f8f",
+   "blob2": "#2436b8",
+   "blob3": "#c4306a"
+  }
+ ],
+ "designs": [
+  {
+   "id": "ownsynthwavebg",
+   "name": "Synthwave",
+   "style": "beams",
+   "colors": [
+    "#150a2b",
+    "#ff3f9f",
+    "#4a4cf0",
+    "#ff9a3d"
+   ],
+   "seed": 21,
+   "soft": 60,
+   "grain": 0,
+   "speed": 3
+  }
+ ],
+ "avatar": {
+  "skin": "theme"
+ }
+}

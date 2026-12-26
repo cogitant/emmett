@@ -1,0 +1,47 @@
+{
+ "format": "emmett",
+ "version": 1,
+ "name": "Espresso",
+ "by": "Emmett",
+ "look": {
+  "theme": "ownespresso",
+  "accent": "",
+  "ambient": true,
+  "ambientStyle": "pulse",
+  "ambientSpeed": 2
+ },
+ "themes": [
+  {
+   "id": "ownespresso",
+   "name": "Espresso",
+   "blur": 8,
+   "bg": "#1e1612",
+   "card": "#2b201a",
+   "text": "#f8ecdf",
+   "accent": "#e0a160",
+   "nav": "#261b15",
+   "blob1": "#5a3a24",
+   "blob2": "#7a4a2a",
+   "blob3": "#3d2a30"
+  }
+ ],
+ "designs": [
+  {
+   "id": "ownespressobg",
+   "name": "Espresso",
+   "style": "rings",
+   "colors": [
+    "#1e1612",
+    "#5a3a24",
+    "#c98a4d"
+   ],
+   "seed": 9,
+   "soft": 45,
+   "grain": 0,
+   "speed": 2
+  }
+ ],
+ "avatar": {
+  "skin": "theme"
+ }
+}

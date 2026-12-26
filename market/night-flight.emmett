@@ -1,0 +1,48 @@
+{
+ "format": "emmett",
+ "version": 1,
+ "name": "Night Flight",
+ "by": "Emmett",
+ "look": {
+  "theme": "ownnightflight",
+  "accent": "",
+  "ambient": true,
+  "ambientStyle": "drift",
+  "ambientSpeed": 2
+ },
+ "themes": [
+  {
+   "id": "ownnightflight",
+   "name": "Night Flight",
+   "blur": 16,
+   "bg": "#070d1c",
+   "card": "#101a30",
+   "text": "#eaf0ff",
+   "accent": "#7fb2ff",
+   "nav": "#0b1426",
+   "blob1": "#1b3a7a",
+   "blob2": "#3b2a78",
+   "blob3": "#0f5a78"
+  }
+ ],
+ "designs": [
+  {
+   "id": "ownnightflightbg",
+   "name": "Night Flight",
+   "style": "stars",
+   "colors": [
+    "#070d1c",
+    "#1f3a78",
+    "#ffffff",
+    "#9fc3ff"
+   ],
+   "seed": 15,
+   "soft": 60,
+   "grain": 0,
+   "speed": 3
+  }
+ ],
+ "avatar": {
+  "skin": "theme"
+ }
+}

@@ -1,0 +1,12 @@
+/* What the avatar's screen shows in each mood. */
+.avatar .face { display: none; }
+.avatar:is([data-mood="calm"], [data-mood="left"], [data-mood="right"], [data-mood="focus"]) .eyes,
+.avatar:is([data-mood="blink"], [data-mood="sleep"]) .shut, .avatar[data-mood="hello"] .smile, .avatar[data-mood="focus"] .line,
+.avatar[data-mood="work"] .dots, .avatar[data-mood="done"] .tick, .avatar[data-mood="alert"] .mark { display: inline; }
+.avatar[data-mood="left"] .eyes { translate: -1px 0; }
+.avatar[data-mood="right"] .eyes { translate: 1px 0; }
+[data-motion="full"] .avatar .dots rect { animation: wait 1.2s steps(1) infinite; }
+[data-motion="full"] .avatar .dots rect:nth-child(2) { animation-delay: .2s; }
+[data-motion="full"] .avatar .dots rect:nth-child(3) { animation-delay: .4s; }
+[data-resting] .avatar * { animation-play-state: paused !important; }
+@keyframes wait { 0% { opacity: 1; } 40% { opacity: .35; } 80% { opacity: 1; } }

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' file: data:">
+  <title>Emmett</title>
+  <link rel="stylesheet" href="themes.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="brand.css">
+  <script src="tools.js"></script>
+  <script src="brand.js"></script>
+  <script src="look.js"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div id="splash" aria-hidden="true">
+    <span>Emmett</span>
+    <small class="tagline"></small>
+  </div>
+  <header id="bar">
+    <img src="../assets/logo.svg" alt="" width="24" height="24"><strong>Emmett</strong><small class="tagline muted"></small>
+    <button id="pill" hidden></button>
+    <button id="clock" hidden></button>
+    <button id="refresh" class="tool"></button>
+    <button id="restart" class="tool"></button>
+  </header>
+  <nav aria-label="Main"></nav>
+  <main id="main" tabindex="-1"></main>
+  <button id="buddy" class="avatar" aria-label="Emmett"></button>
+  <div id="status" role="status"></div>
+  <script src="splash.js"></script>
+  <script src="backgrounds.js"></script>
+  <script src="names.js"></script>
+  <script src="app.js"></script>
+  <script src="buddy.js"></script>
+  <script src="makers.js"></script>
+  <script src="parts.js"></script>
+  <script src="extras.js"></script>
+  <script src="launch.js"></script>
+  <script src="shell.js"></script>
+  <script src="help.js"></script>
+  <script src="share.js"></script>
+</body>
+</html>

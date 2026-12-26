@@ -1,0 +1,19 @@
+{
+ "format": "emmett",
+ "version": 1,
+ "name": "Reading",
+ "by": "Emmett",
+ "modes": [
+  {
+   "name": "Reading",
+   "blurb": "Dark, warm and calm",
+   "color": "#a8683c",
+   "changes": {
+    "dark": "on",
+    "warm": "on",
+    "notifications": "off",
+    "animations": "off"
+   }
+  }
+ ]
+}

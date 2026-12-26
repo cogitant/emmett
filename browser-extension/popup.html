@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Emmett Tab Tidy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { width: 270px; margin: 0; padding: 18px; font: 14px/1.5 system-ui, sans-serif; background: light-dark(#fbf6ec, #101b1b); color: light-dark(#1c2b2a, #edf1ec); }
+    h1 { font-size: 17px; margin: 0 0 12px; }
+    label { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
+    input[type="number"] { width: 70px; }
+    input, select { font: inherit; accent-color: #2f9e8f; }
+    p { margin: 12px 0 0; opacity: .75; font-size: 12.5px; }
+  </style>
+</head>
+<body>
+  <h1>Tab Tidy</h1>
+  <label>Tidy unused tabs <input id="on" type="checkbox"></label>
+  <label>After minutes <input id="minutes" type="number" min="1" max="1440"></label>
+  <label>What to do <select id="action"><option value="close">Close the tab</option><option value="sleep">Put it to sleep</option></select></label>
+  <p>Pinned, grouped and playing tabs stay. Reopen a closed tab with Ctrl+Shift+T (Cmd on Mac).</p>
+  <script src="popup.js"></script>
+</body>
+</html>

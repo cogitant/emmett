@@ -1,0 +1,31 @@
+// The names of all screens, used by the main window and the launcher.
+const CORE = { home: 'Home', library: 'Library', settings: 'Settings', help: 'Help', pro: 'Emmett Pro' };
+// id: [name, what it does, group in the library]
+const PARTS = {
+  checkup: ['PC checkup', 'Finds what slows this computer down or does not work, and helps you fix it', 'system'],
+  modes: ['Modes', 'Switch many settings at once for work, games or rest', 'system'],
+  tidy: ['Tidy', 'Clears away windows and tabs you stopped using', 'system'],
+  storage: ['Free up space', 'Finds temporary files and caches that can go', 'system'],
+  bigfiles: ['Large files', 'Finds the biggest files in your folders', 'system'],
+  optimize: ['Optimize', 'Performance, privacy, mouse and startup apps', 'system'],
+  desktop: ['Desktop', 'Make backgrounds that move, and change the taskbar and folders', 'system'],
+  appearance: ['Themes', 'Liquid Glass, Aurora and more, or make your own', 'system'],
+  monitor: ['Memory', 'See which apps use the most memory and close them', 'system'],
+  actions: ['Quick actions', 'Lock, sleep, sound, repairs and more in one click', 'system'],
+  report: ['Computer report', 'All the details of this computer, ready to copy', 'system'],
+  timer: ['Focus timer', 'Work in rounds with breaks, and turn a mode on while you focus', 'focus'],
+  todo: ['To-do list', 'Tick off small steps', 'focus'],
+  notes: ['Quick notes', 'A page for thoughts, saved as you type', 'focus'],
+  sounds: ['Calm sounds', 'Mix rain, ocean and wind to block out noise', 'focus'],
+  breathe: ['Breathe', 'A slow breathing guide', 'focus'],
+  breaks: ['Eye breaks', 'Reminds you to look away from the screen', 'focus'],
+  launcher: ['Launcher', 'Find and open any app, and make your own keyboard shortcuts', 'tools'],
+  market: ['Marketplace', 'Try themes, backgrounds and modes from others, and share yours', 'tools'],
+  favourites: ['Favourites', 'Open your apps, folders and websites from one place', 'tools'],
+  clock: ['Clock', 'Stopwatch and world clock', 'tools'],
+  calendar: ['Calendar', 'The month at a glance', 'tools'],
+  calculator: ['Calculator', 'Quick sums', 'tools'],
+  converter: ['Converter', 'Length, weight, temperature and more', 'tools'],
+  passwords: ['Password maker', 'Strong passwords, made on this computer', 'tools'],
+  colours: ['Colour picker', 'Pick any colour on your screen', 'tools'],
+};

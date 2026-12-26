@@ -1,0 +1,20 @@
+{
+  "name": "emmett",
+  "productName": "Emmett",
+  "version": "0.7.0",
+  "description": "PC care and control: optimize, clean and customize your computer.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "icons": "electron scripts/make-icons.js",
+    "package": "electron-packager . Emmett --out=dist/0.7 --overwrite --icon=assets/icon --extra-resource=browser-extension --ignore=\"^/(test|docs|scripts|dist|browser-extension)\""
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  },
+  "market": "",
+  "license": "GPL-3.0-only"
+}
